@@ -1,0 +1,14 @@
+# Personal face images & encodings excluded from public repo
+other_files/known_faces/
+other_files/threat_persons/
+other_files/unknown_persons/
+**/face_encodings.pkl
+
+# Python / OS junk
+__pycache__/
+*.pyc
+*.pyo
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*
